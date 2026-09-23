@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "CommitGremlin",
+  "version": "0.2.0",
+  "description": "Automatically sync accepted LeetCode solutions to GitHub",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://leetcode.com/*",
+    "https://api.github.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "CommitGremlin",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://leetcode.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
