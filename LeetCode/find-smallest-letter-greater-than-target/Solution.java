@@ -10,22 +10,25 @@
 10         
 11            if(letters[mid]==target)
 12            {
-13                   return letters[mid+1];
-14                
-15                
-16            }
-17            else if(letters[mid]<target)
-18            {
-19                low=mid+1;
-20            }
-21            else
-22            {
-23                index=mid;
-24               
-25                high=mid-1;
-26            }
-27        }
-28        return letters[index];
-29       
-30    }
-31}
+13                   if(mid+1<letters.length)
+14                   {
+15                    return letters[mid+1];
+16                   }
+17                
+18                
+19            }
+20            else if(letters[mid]<target)
+21            {
+22                low=mid+1;
+23            }
+24            else
+25            {
+26                index=mid;
+27               
+28                high=mid-1;
+29            }
+30        }
+31        return letters[index];
+32       
+33    }
+34}
