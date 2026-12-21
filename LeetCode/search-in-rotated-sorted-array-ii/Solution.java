@@ -23,7 +23,7 @@
 23            }
 24            else
 25            {
-26                if(nums[low]>=target && nums[mid]>target)
+26                if(nums[low]>=target || nums[mid]>target)
 27                {
 28                    high=mid-1;
 29                }
