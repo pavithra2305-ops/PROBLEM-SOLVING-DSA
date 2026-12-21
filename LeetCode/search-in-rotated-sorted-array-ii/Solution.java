@@ -29,7 +29,7 @@
 29            }
 30            else  
 31            {
-32                if(nums[low]<=target && nums[mid]>target)
+32                if(nums[low]<=target  nums[mid]>target)
 33                {
 34                    high=mid-1;
 35                }
