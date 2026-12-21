@@ -10,7 +10,7 @@
 10         
 11            if(letters[mid]==target)
 12            {
-13               continue;
+13               return letters[mid];
 14                
 15            }
 16            else if(letters[mid]<target)
