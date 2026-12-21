@@ -2,7 +2,7 @@
 2    public int mySqrt(int x) {
 3        int low=2;
 4        int high=x-1;
-5        int index=0;
+5        int index=1;
 6
 7        while(low<=high)
 8        {
