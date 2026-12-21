@@ -8,7 +8,7 @@
 8            int mid=low+(high-low)/2;
 9            if(letters[mid]==target)
 10            {
-11                if(mid<letters.length-1)
+11                if(mid<letters.length)
 12                {
 13                    return letters[mid+1];
 14                }
