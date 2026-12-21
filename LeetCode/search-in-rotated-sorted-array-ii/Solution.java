@@ -37,16 +37,21 @@
 37                {
 38                    return true;
 39                }
-40                 if(nums[mid]>target && nums[low]<target)
-41                {
-42                    high=mid-1;
-43                }
-44                else
-45                {
-46                    low=mid+1;
-47                }
-48            }
-49        }
-50        return false;
-51    }
-52}
+40                 if(nums[mid]>target)
+41                 
+42                 {
+43                    high=mid-1;
+44                 }
+45                 if(nums[low]<target)
+46                {
+47                    low++;
+48                }
+49                else
+50                {
+51                    low=mid+1;
+52                }
+53            }
+54        }
+55        return false;
+56    }
+57}
