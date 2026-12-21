@@ -10,29 +10,35 @@
 10            {
 11                return true;
 12            }
-13            else if(nums[mid]<target)
+13            if(nums[low]==nums[mid] && nums[high]==nums[mid])
 14            {
-15                if(target>nums[mid] && target<=nums[high])
-16                {
-17                    low=mid+1;
-18                }
-19                else
-20                {
-21                    high=mid-1;
-22                }
-23            }
-24            else
-25            {
-26                if(nums[low]<=target || nums[mid]>target)
-27                {
-28                    high=mid-1;
-29                }
-30                else
-31                {
-32                    low=mid+1;
-33                }
-34            }
-35        }
-36        return false;
-37    }
-38}
+15                low++;
+16                high--;
+17
+18            }
+19            else if(nums[mid]<nums[high])
+20            {
+21                if(target>nums[mid] && target<=nums[high])
+22                {
+23                    low=mid+1;
+24                }
+25                else
+26                {
+27                    high=mid-1;
+28                }
+29            }
+30            else  
+31            {
+32                if(nums[low]<=target && nums[mid]>target)
+33                {
+34                    high=mid-1;
+35                }
+36                else
+37                {
+38                    low=mid+1;
+39                }
+40            }
+41        }
+42        return false;
+43    }
+44}
