@@ -5,10 +5,10 @@
 5        double sum =0;
 6        for(int i=0;i<dist.length;i++)
 7        {
-8            sum+=(double)(dist[i]/mid);
+8            sum+=(double)dist[i]/mid;
 9            if(i<dist.length-1)
 10            {
-11            sum+=(double)(1-(dist[i]/mid));
+11            sum+=(1-(double)dist[i]/mid);
 12            }
 13        }
 14        System.out.println(sum);
