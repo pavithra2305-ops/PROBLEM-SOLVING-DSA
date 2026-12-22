@@ -8,9 +8,9 @@
 8        }
 9        return maxi;
 10    }
-11    public int check(int[] piles,int mid)
+11    public long check(int[] piles,int mid)
 12    {
-13        int total=0;
+13        long total=0;
 14        for(int a : piles)
 15        {
 16            total+=(a+mid-1)/mid;
