@@ -12,15 +12,29 @@
 12            {
 13                mini=nums[mid];
 14            }
-15            if(nums[low]<nums[high])
+15            if(low<=mid-1 && mid+1<=high)
 16            {
-17                high=mid;
-18            }
-19            else
-20            {
-21                low=mid+1;
-22            }
-23        }
-24        return mini;
-25    }
-26}
+17               if(nums[mid-1]<nums[mid+1])
+18               {
+19                high=mid-1;
+20               }
+21               else
+22               {
+23                low=mid+1;
+24               }
+25            }
+26            else
+27            {
+28                if(low<=mid-1)
+29                {
+30                    high=mid-1;
+31                }
+32                else
+33                {
+34                    low=mid+1;
+35                }
+36            }
+37        }
+38        return mini;
+39    }
+40}
