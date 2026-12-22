@@ -15,7 +15,7 @@
 15        {
 16            total+=(a+mid-1)/mid;
 17        }
-18        return (long)total;
+18        return total;
 19    }
 20    public int minEatingSpeed(int[] piles, int h) {
 21        int low=1;
