@@ -27,12 +27,12 @@
 27            low=Math.max(low,weights[i]);
 28            high+=weights[i];
 29        }
-30        while(low<high)
+30        while(low<=high)
 31        {
 32            int mid=low+(high-low)/2;
 33            if(check(mid,weights)<=days)
 34            {
-35                high=mid;
+35                high=mid-1;
 36            }
 37            else
 38            {
