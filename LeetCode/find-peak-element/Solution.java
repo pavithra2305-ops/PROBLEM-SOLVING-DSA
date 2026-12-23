@@ -2,7 +2,7 @@
 2    public int findPeakElement(int[] nums) {
 3       int n=nums.length;
 4        
-5        if(n==1 || (nums[0]>nums[n-1]))
+5        if(n==1 || (nums[0]>nums[1]))
 6        {
 7        return 0;
 8    }
