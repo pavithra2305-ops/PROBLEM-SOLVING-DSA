@@ -20,13 +20,13 @@
 20        {
 21            return mid;
 22        }
-23        else if(nums[mid]>nums[mid-1])
+23        else if(nums[mid]>nums[mid+1])
 24        {
-25            low=mid+1;
+25            high=mid-1;
 26        }
 27        else
 28        {
-29            high=mid+1;
+29            low=mid+1;
 30        }
 31    }
 32    return -1;
