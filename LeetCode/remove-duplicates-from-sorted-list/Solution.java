@@ -12,7 +12,7 @@
 12    public ListNode deleteDuplicates(ListNode head) {
 13        ListNode temp=head;
 14        ListNode prev=temp;
-15        if(prev.next==null)
+15        if(prev==null  || prev.next==null)
 16        {
 17            return head;
 18        }
