@@ -30,7 +30,11 @@
 30        {
 31        curr.next=curr.next.next;
 32        }
-33        return head;
-34        
-35    }
-36}
+33        else
+34        {
+35            return null;
+36        }
+37        return head;
+38        
+39    }
+40}
