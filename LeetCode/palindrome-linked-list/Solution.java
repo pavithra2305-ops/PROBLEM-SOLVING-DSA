@@ -17,34 +17,38 @@
 17            len++;
 18            temp=temp.next;
 19        }
-20
-21        ListNode prev=null;
-22        ListNode curr=head;
-23        int i=0;
+20        if(len==1)
+21        {
+22            return true;
+23        }
 24
-25        while(i<len/2)
-26        {
-27            ListNode next=curr.next;
+25        ListNode prev=null;
+26        ListNode curr=head;
+27        int i=0;
 28
-29            curr.next=prev;
-30            prev=curr;
-31            curr=next;
-32            System.out.println(prev.val  );
-33            i++;
-34        }
-35        ListNode temp2=curr ;
-36
-37        while(temp2!=null)
-38        {
-39             
-40            if(prev.val!=temp2.val)
-41            {
-42                return false;
-43            }
-44            prev=prev.next;
-45            temp2=temp2.next;
-46        }
-47        return true;
-48
-49    }
-50}
+29        while(i<len/2)
+30        {
+31            ListNode next=curr.next;
+32
+33            curr.next=prev;
+34            prev=curr;
+35            curr=next;
+36            System.out.println(prev.val  );
+37            i++;
+38        }
+39        ListNode temp2=curr ;
+40
+41        while(temp2!=null)
+42        {
+43             
+44            if(prev.val!=temp2.val)
+45            {
+46                return false;
+47            }
+48            prev=prev.next;
+49            temp2=temp2.next;
+50        }
+51        return true;
+52
+53    }
+54}
