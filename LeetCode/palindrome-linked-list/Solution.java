@@ -36,19 +36,22 @@
 36            System.out.println(prev.val);
 37            i++;
 38        }
-39        ListNode temp2=curr ;
-40
-41        while(temp2!=null)
-42        {
-43             
-44            if(prev.val!=temp2.val)
-45            {
-46                return false;
-47            }
-48            prev=prev.next;
-49            temp2=temp2.next;
-50        }
-51        return true;
-52
-53    }
-54}
+39       if(len%2!=0)
+40       {
+41        curr=curr.next;
+42       }
+43
+44        while(curr!=null)
+45        {
+46             
+47            if(prev.val!=curr.val)
+48            {
+49                return false;
+50            }
+51            prev=prev.next;
+52            curr=curr.next;
+53        }
+54        return true;
+55
+56    }
+57}
