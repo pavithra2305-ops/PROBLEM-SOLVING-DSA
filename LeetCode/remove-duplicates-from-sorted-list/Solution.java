@@ -10,26 +10,30 @@
 10 */
 11class Solution {
 12    public ListNode deleteDuplicates(ListNode head) {
-13        ListNode dummy=new ListNode(-1);
-14        ListNode prev=dummy;
-15        dummy.next=head;
-16        ListNode curr=head;
-17
-18        while(curr!=null)
-19        {
-20            if(prev.val==curr.val)
-21            {
-22                prev.next=curr.next;
-23                curr=prev.next;
-24            }
-25            else
-26            {
-27                prev=curr;
-28                curr=curr.next;
-29            }
-30        }
-31        return dummy.next;
-32
-33        
-34    }
-35}
+13        ListNode temp=head;
+14        ListNode prev=temp;
+15        if(prev.next==null)
+16        {
+17            return head;
+18        }
+19    
+20        ListNode curr=prev.next;
+21
+22        while(curr!=null)
+23        {
+24            if(prev.val==curr.val)
+25            {
+26                prev.next=curr.next;
+27                curr=prev.next;
+28            }
+29            else
+30            {
+31                prev=curr;
+32                curr=curr.next;
+33            }
+34        }
+35        return temp;
+36
+37        
+38    }
+39}
