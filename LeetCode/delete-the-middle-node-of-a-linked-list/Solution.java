@@ -26,8 +26,11 @@
 26                curr=curr.next;
 27            
 28        }
-29        curr.next=curr.next.next;
-30        return head;
-31        
-32    }
-33}
+29        if(curr.next!=null)
+30        {
+31        curr.next=curr.next.next;
+32        }
+33        return head;
+34        
+35    }
+36}
