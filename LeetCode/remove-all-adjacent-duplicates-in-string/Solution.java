@@ -17,15 +17,15 @@
 17                st.pop();
 18            }
 19        }
-20        int i=0;
+20         
 21        String a ="";
-22        while(i<=st.size())
+22        while(!st.isEmpty())
 23        {
 24            a+=st.pop();
-25            i++;
+25             
 26        }
 27        String b="";
-28        i=a.length()-1;
+28        int i=a.length()-1;
 29        while(i>=0)
 30        {
 31            b+=a.charAt(i);
